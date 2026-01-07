@@ -96,22 +96,6 @@ const Portfolio: React.FC = () => {
       division: 'GP Portfolio [Avishag]',
     },
     {
-      id: 14,
-      name: 'Remilk',
-      url: 'https://remilk.com/',
-      status: 'active',
-      category: 'FoodTech',
-      division: 'GP Portfolio [Avishag]',
-    },
-    {
-      id: 15,
-      name: 'Calmigo',
-      url: 'https://calmigo.com/',
-      status: 'active',
-      category: 'Wellness',
-      division: 'GP Portfolio [Avishag]',
-    },
-    {
       id: 16,
       name: 'Moovex',
       url: 'https://www.movexii.com/en',
@@ -125,14 +109,6 @@ const Portfolio: React.FC = () => {
       url: 'https://www.simplex.com/',
       status: 'acquired',
       category: 'Fintech',
-      division: 'GP Portfolio [Avishag]',
-    },
-    {
-      id: 18,
-      name: 'Zoomd',
-      url: 'https://zoomd.com/',
-      status: 'ipo',
-      category: 'Marketing',
       division: 'GP Portfolio [Avishag]',
     },
     {
@@ -216,7 +192,9 @@ const Portfolio: React.FC = () => {
           href={company.url || '#'}
           target="_blank"
           rel="noopener noreferrer"
-          className="block vintage-border vintage-shadow bg-white rounded-lg p-3 sm:p-4 md:p-5 lg:p-6 h-full hover:shadow-lg group"
+          className={`block vintage-border vintage-shadow bg-white rounded-lg p-3 sm:p-4 md:p-5 lg:p-6 h-full hover:shadow-lg group ${
+            company.status === 'acquired' ? 'border-green-300 shadow-green-100' : ''
+          }`}
         >
           <div className="flex flex-col h-full">
             {/* Logo section */}
@@ -248,7 +226,7 @@ const Portfolio: React.FC = () => {
                 {company.category}
               </span>
               {company.status === 'acquired' && (
-                <span className="inline-flex items-center justify-center text-xs px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-black/10 text-black/80 vintage-text tracking-wider leading-none">
+                <span className="inline-flex items-center justify-center text-xs px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-green-500 text-white vintage-text tracking-wider leading-none font-medium">
                   Acquired
                 </span>
               )}
