@@ -75,7 +75,7 @@ const Portfolio: React.FC = () => {
       id: 10,
       name: 'Rightbound',
       url: 'https://rightbound.io/',
-      status: 'active',
+      status: 'acquired',
       category: 'Sales',
       division: 'GP Portfolio [Avishag]',
     },
