@@ -17,7 +17,7 @@ const Portfolio: React.FC = () => {
   const companies: PortfolioCompany[] = [
     {
       id: 1,
-      name: 'Dream Security',
+      name: 'Dream',
       url: 'https://dreamgroup.com/',
       status: 'active',
       category: 'Security',
@@ -65,10 +65,10 @@ const Portfolio: React.FC = () => {
     },
     {
       id: 9,
-      name: 'Antidot',
-      url: 'https://www.antidot.net/',
+      name: 'Antidote',
+      url: 'https://www.antidotehealth.com/',
       status: 'active',
-      category: 'Fintech, AI',
+      category: 'Health',
       division: 'GP Portfolio [Avishag]',
     },
     {
@@ -120,7 +120,47 @@ const Portfolio: React.FC = () => {
       division: 'GP Portfolio [Avishag]',
     },
     {
+      id: 21,
+      name: 'Xtend',
+      url: 'https://www.xtend.me/',
+      status: 'ipo',
+      category: 'Defense',
+      division: 'GP Portfolio [Avishag]',
+    },
+    {
       id: 20,
+      name: 'Matia',
+      url: 'https://www.matia.io/',
+      status: 'active',
+      category: 'AI',
+      division: 'Velocity<sup>x</sup>',
+    },
+    {
+      id: 22,
+      name: 'Plurai',
+      url: 'https://www.plurai.ai/',
+      status: 'active',
+      category: 'AI',
+      division: 'Velocity<sup>x</sup>',
+    },
+    {
+      id: 23,
+      name: 'Troupai',
+      url: 'https://troupai.com/',
+      status: 'active',
+      category: 'Infra AI',
+      division: 'Velocity<sup>x</sup>',
+    },
+    {
+      id: 24,
+      name: 'Yuki',
+      url: 'https://yukidata.com/',
+      status: 'active',
+      category: 'Data',
+      division: 'Velocity<sup>x</sup>',
+    },
+    {
+      id: 25,
       name: 'Stealth AI',
       url: '',
       status: 'active',
@@ -128,24 +168,8 @@ const Portfolio: React.FC = () => {
       division: 'Velocity<sup>x</sup>',
     },
     {
-      id: 22,
-      name: 'Troup.Ai [Stealth] Infra A',
-      url: '',
-      status: 'active',
-      category: 'Infra AI',
-      division: 'Velocity<sup>x</sup>',
-    },
-    {
-      id: 23,
-      name: 'Oz [stealth] EW',
-      url: '',
-      status: 'active',
-      category: 'EW',
-      division: 'Velocity<sup>x</sup>',
-    },
-    {
-      id: 24,
-      name: 'Stealth AI - Agent',
+      id: 26,
+      name: 'Stealth AI World Models',
       url: '',
       status: 'active',
       category: 'AI',
@@ -180,8 +204,18 @@ const Portfolio: React.FC = () => {
     } else if (company.name === 'Deci') {
       logoSrc = '/images/logos/deciai.png';
       imgClassName = 'object-contain h-6 sm:h-8 md:h-10 w-auto filter contrast-110 brightness-90';
-    } else if (company.name === 'Oz [stealth] EW') {
-      logoSrc = '/images/logos/LOGO_OZ.jpg';
+    } else if (company.name === 'Matia') {
+      logoSrc = '/images/logos/matia.svg';
+    } else if (company.name === 'Plurai') {
+      logoSrc = '/images/logos/plurai.png';
+    } else if (company.name === 'Troupai') {
+      logoSrc = '/images/logos/troupai.webp';
+    } else if (company.name === 'Yuki') {
+      logoSrc = '/images/logos/yuki.svg';
+    } else if (company.name === 'Antidote') {
+      logoSrc = '/images/logos/antidote.svg';
+    } else if (company.name === 'Xtend') {
+      logoSrc = '/images/logos/xtend.png';
     } else if (company.url) {
       logoSrc = generateLogoUrl(company.url);
     }
