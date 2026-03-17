@@ -56,6 +56,14 @@ const Portfolio: React.FC = () => {
       division: 'GP Portfolio [Avishag]',
     },
     {
+      id: 21,
+      name: 'Xtend',
+      url: 'https://www.xtend.me/',
+      status: 'ipo',
+      category: 'Defense',
+      division: 'GP Portfolio [Avishag]',
+    },
+    {
       id: 8,
       name: 'Laguna Health',
       url: 'https://www.lagunahealth.com/about-us',
@@ -109,22 +117,6 @@ const Portfolio: React.FC = () => {
       url: 'https://www.simplex.com/',
       status: 'acquired',
       category: 'Fintech',
-      division: 'GP Portfolio [Avishag]',
-    },
-    {
-      id: 19,
-      name: 'Conbo',
-      url: 'https://www.conbo.ai/',
-      status: 'active',
-      category: 'AI',
-      division: 'GP Portfolio [Avishag]',
-    },
-    {
-      id: 21,
-      name: 'Xtend',
-      url: 'https://www.xtend.me/',
-      status: 'ipo',
-      category: 'Defense',
       division: 'GP Portfolio [Avishag]',
     },
     {
