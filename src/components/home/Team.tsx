@@ -59,7 +59,7 @@ const Team: React.FC = () => {
     {
       id: 13,
       name: 'Eti Fakiri',
-      title: 'Director of Product Management @ Meta Superintelligence Labs',
+      title: 'Director of Product Management at Meta Superintelligence Labs',
       linkedin: 'https://www.linkedin.com/in/estherfakiri/',
       image: '/images/team/eti_fakiri.png'
     },
@@ -73,7 +73,7 @@ const Team: React.FC = () => {
     {
       id: 11,
       name: 'Daniella Gutlansky',
-      title: 'Director of product management, Wayve AI, Operator Velocity X',
+      title: 'Director of product management at Wayve AI, Operator Velocity X',
       linkedin: 'https://www.linkedin.com/in/daniella-gutlansky/',
       image: '/images/team/daniella_gutlansk.png'
     },
