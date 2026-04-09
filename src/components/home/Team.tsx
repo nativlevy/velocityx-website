@@ -73,7 +73,7 @@ const Team: React.FC = () => {
     {
       id: 11,
       name: 'Daniella Gutlansky',
-      title: 'Senior Product Management @Cruise, Operator Velocity X',
+      title: 'Director of product management, Wayve AI, Operator Velocity X',
       linkedin: 'https://www.linkedin.com/in/daniella-gutlansky/',
       image: '/images/team/daniella_gutlansk.png'
     },
