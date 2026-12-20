@@ -4,305 +4,101 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Velocityx</title>
-<meta name="description" content="Velocityx is inception capital in Tel Aviv, for founders building in AI. From −1 to 1.">
+<meta name="description" content="Velocityx is inception capital for technical founders building in AI. Tel Aviv. From −1 to 1.">
 <meta property="og:title" content="Velocityx">
-<meta property="og:description" content="Inception capital, Tel Aviv. For founders building in AI.">
+<meta property="og:description" content="Inception capital for technical founders building in AI. Tel Aviv.">
 <meta property="og:image" content="https://www.velocityx.vc/waves.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono:wght@400..600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#000;--ink:#EDEDED;--mute:#A1A1A1;--dim:#6E6E6E;--line:#262626;--acc:#5B82F5}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--mute);font:16px/1.6 'Geist',system-ui,sans-serif;overflow-x:clip}
-a{color:var(--ink);text-decoration:none}a:hover{color:#fff}
-a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
-h1,h2,h3{color:var(--ink);margin:0;font-weight:500}
-p{margin:0}
-.mono{font-family:'Geist Mono',ui-monospace,monospace}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.eye{font-family:'Geist Mono',monospace;font-size:14px;color:var(--dim)}
-section{padding:80px 0 0}@media(max-width:600px){section{padding:64px 0 0}}
-h2{font-size:clamp(28px,3vw,38px);letter-spacing:-.03em;line-height:1.15}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:root{color-scheme:light!important;--ink:#111111;--mute:#555555;--dim:#8A8A8A;--acc:#2F5BE0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--mute);font:17px/1.65 'Geist',system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 72px}
+h1{font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin:0 0 28px}header h1{margin:0}nav{margin:0;color:var(--dim);font-size:17px}nav a{color:var(--ink);border:0;margin:0 4px}nav a:hover{color:var(--ink)}html{scroll-behavior:smooth}[id]{scroll-margin-top:24px}
+sup{color:var(--acc);font-size:.65em;font-weight:600}
+.tag{margin:0 0 32px;color:var(--mute)}
+p{margin:0 0 14px}
+b{color:var(--ink);font-weight:600}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid #D4D4D4}
+a:hover{border-color:var(--acc)}
+.acc{color:var(--acc);font-weight:600}
+ul{list-style:none;margin:-6px 0 14px;padding:0}
+li{position:relative;padding-left:1.1em}
+li::before{content:"•";position:absolute;left:0;color:var(--dim)}
+.n{color:var(--acc);font-family:'Geist Mono',monospace;font-weight:600}
+.x{color:var(--dim)}.x a{color:var(--mute)}
+#how + ul .n{display:inline-block;min-width:1.8em}
+hr{border:0;border-top:1px dashed #E2E2E2;margin:28px 0}
+footer{color:var(--dim);font-size:13px}
+@media(max-width:600px){main{padding:40px 20px 56px}body{font-size:16px}}
 </style>
 </head>
 <body>
+<main>
 
-<style>
-.hero{position:relative;min-height:min(92vh,880px);display:flex;flex-direction:column;overflow:hidden;background:#0a0a0a}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.62);transform:scale(1.04);transition:filter 1.2s ease,transform 6s ease}
-.hero.color video{filter:grayscale(0) contrast(1.05) brightness(.68);transform:scale(1)}
-@media (hover:hover){.hero:hover video{filter:grayscale(0) contrast(1.05) brightness(.68);transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.15) 20%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.9) 100%),linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 75%);pointer-events:none}
-.hero>*{position:relative;z-index:1}
-nav{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:24px 0}
-.logo{font-weight:600;font-size:19px;letter-spacing:.02em}
-.logo{display:flex;flex-direction:column;line-height:1.1}.logo small{font-family:'Geist Mono',monospace;font-size:11px;font-weight:400;letter-spacing:.02em;color:#C8C8C8;margin-top:4px}
-.logo sup{font-size:.6em;color:var(--acc);margin-left:1px}
-.links{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}
-.links a{color:#D4D4D4}.links a.navshack{color:#fff;border-bottom:1px solid var(--acc)}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-family:'Geist Mono',monospace;font-size:14px}
-.btn.line{border:1px solid rgba(255,255,255,.28);color:var(--ink)}
-.btn.solid{background:var(--ink);color:#000}.btn.solid:hover{background:#fff;color:#000}
-.vx-mark{position:absolute;right:clamp(20px,4vw,56px);bottom:clamp(28px,5vw,64px);z-index:2;font-weight:700;font-size:clamp(40px,4.5vw,64px);letter-spacing:-.04em;line-height:1;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.5)}.vx-mark sup{font-size:.5em;color:var(--acc);margin-left:1px}
-.hero-copy{margin-top:auto;padding:0 0 72px;display:flex;flex-direction:column;gap:20px;max-width:860px}
-.hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.55);font-size:clamp(46px,7vw,92px);line-height:1;letter-spacing:-.045em;font-weight:600}
-.hero .sub2h{font-size:clamp(18px,1.7vw,22px);color:#E6E6E6;max-width:560px;text-shadow:0 1px 10px rgba(0,0,0,.7)}.hero .sub2h b{color:#fff;font-weight:500}
-.hero .sub{font-size:clamp(18px,1.6vw,21px);color:#F2F2F2;text-shadow:0 1px 12px rgba(0,0,0,.7);max-width:560px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.cap{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;padding:14px 0 18px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#9A9A9A}
-.cap .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#777;margin-right:8px;transition:background .6s}
-.cap .shk{color:#C9C9C9;display:inline-flex;align-items:center;min-height:32px;border-bottom:1px solid rgba(255,255,255,.25)}.cap .shk:hover{color:#fff;border-color:var(--acc)}
-.hero:hover .cap .dot,.hero.color .cap .dot{background:var(--acc)}
-</style>
-<header class="hero" id="top">
-<video autoplay muted loop playsinline preload="auto" poster="/waves.jpg" aria-hidden="true"><source src="/waves.mp4" type="video/mp4"></video>
-<div class="wrap" style="width:100%;flex:1;display:flex;flex-direction:column">
-<nav>
-<a href="#top" class="logo"><span>Velocity<sup>x</sup></span></a>
-<div class="links"><a href="#method">Method</a><a href="#who">Who</a><a href="#portfolio">Portfolio</a><a href="#avishag">V<sup style="font-size:.6em;color:var(--acc)">x</sup></a><a class="navshack" href="https://www.apex.org.il/the-shack">The Shack ↗</a></div>
-</nav>
-<div class="hero-copy">
-<h1>From <span style="color:var(--acc)">−1</span> to 1.</h1>
-<p class="sub2h">Inception capital for founders building in AI.<b style="display:block;margin-top:2px">We start before there’s a deck, a company, or even an idea.</b></p>
-</div>
-</div>
-</header>
+<header><h1>Velocity<sup>x</sup></h1><nav><a href="#portfolio">Portfolio</a> / <a href="#about">About</a> / <a href="https://www.apex.org.il/the-shack">The Shack ↗</a> / <a href="https://www.apex.org.il">APEX ↗</a></nav></header>
+<p class="tag">Inception capital for technical founders building in AI. Tel Aviv.</p>
 
+<p id="why"><b>AI changes daily. Hard problems don’t.</b> Beneath the hype, two things are left: a problem worth a decade, and the people beside you.<br>Both are chosen early. That’s why I start at <span class="acc">−1</span>, and stay with you to 1.</p>
 
-<style>
-.method{display:flex;flex-direction:column;gap:28px;max-width:900px}
-.eq{display:flex;flex-wrap:wrap;align-items:center;gap:.35em;font-size:clamp(56px,9vw,120px);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--ink)}
-.eq i{font-style:normal;color:var(--dim);font-weight:400}
-.method h2{margin-top:12px}
-.method p.b{font-size:18px;max-width:720px}
-.strong{color:var(--ink);font-weight:600;font-size:18px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:56px}
-.step{border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s}
-.step:hover{border-color:#34477A}
-.step .num{font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--acc)}
-.step h3{font-size:22px}
-.lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px}
-.lc{display:flex;flex-direction:column;padding-right:28px}
-.lc .n{font-size:clamp(40px,4vw,56px);font-weight:500;letter-spacing:-.04em;line-height:1;color:var(--acc)}
-.lc h3{font-size:22px;margin:10px 0 22px}
-.lc .lab{font-family:'Geist Mono',monospace;font-size:12px;color:#C8C8C8;margin-bottom:8px;display:flex;align-items:center}
-.lc .lab.vx{color:var(--acc)}.lc .lab b{font-family:'Geist',sans-serif;font-size:16px;font-weight:700;letter-spacing:-.03em;margin-right:6px;color:#fff}.lc .lab b sup{color:var(--acc);font-size:.6em}
-.lc+.lc .lab{visibility:hidden}
-.lc .y{font-size:16px;color:#CFCFCF;border:1px solid #2a2a2a;border-radius:8px;padding:14px 16px;min-height:4.6em;margin-right:4px}
-.lc .w{font-size:16px;color:var(--ink);background:rgba(91,130,245,.09);border:1px solid rgba(91,130,245,.38);border-radius:8px;padding:14px 16px;min-height:6.4em;margin-right:4px}.lc .w b{font-weight:500}
-.seg{position:relative;height:3px;background:var(--acc);margin:20px -28px 20px 0}
-.seg i{position:absolute;left:0;top:-6px;width:15px;height:15px;border-radius:50%;background:#000;border:2.5px solid var(--acc);box-sizing:border-box}
-.lc.last .seg{margin-right:0}
-.lc.last .seg::after{content:"";position:absolute;right:-2px;top:-4px;border-left:9px solid var(--acc);border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
-@media(max-width:700px){.lanes{grid-template-columns:1fr;gap:36px}.lc{padding-right:0}.lc+.lc .lab{visibility:visible}.seg{margin:16px 0}.lc .y,.lc .w{min-height:0;margin-right:0}}
-.method .mh{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em;margin-top:0}
-.method .tm{font-size:clamp(20px,2vw,24px);color:var(--ink);letter-spacing:-.02em;max-width:720px;line-height:1.35}
-.formula{padding-top:6px;font-family:'Geist Mono',monospace;font-size:clamp(18px,2vw,24px);color:var(--ink);margin:18px 0 0;letter-spacing:-.01em}.formula span{color:var(--acc)}.formula .vec{font-style:normal;position:relative;display:inline-block}.formula .vec::before{content:"";position:absolute;left:1px;right:-1px;top:-.02em;height:2px;background:currentColor}.formula .vec::after{content:"";position:absolute;right:-4px;top:calc(-.02em - 3px);border-left:6px solid currentColor;border-top:4px solid transparent;border-bottom:4px solid transparent}.fx{font-family:'Geist Mono',monospace;font-size:13px;color:var(--mute);margin-top:6px}.fx b{color:var(--acc);font-weight:500}
-.track{position:relative;height:36px;margin-top:18px}
-.track .walker{position:absolute;left:2px;top:4px;color:var(--ink)}
-.track .lbl{position:absolute;left:30px;top:12px;font-family:'Geist Mono',monospace;font-size:13px;color:var(--acc)}
-.track .lbl sup{color:var(--acc)}
-.track .ln{position:absolute;left:0;right:0;top:32px;height:3px;border-radius:2px;background:var(--acc)}
-.track .ln::before{display:none}
-.track .ln::after{content:"";position:absolute;right:-1px;top:-4px;border-left:9px solid var(--acc);border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
-.track+.steps{margin-top:16px}
-@media(max-width:600px){.track .ln{display:none}.track{height:auto;margin-bottom:8px}.track .lbl{position:static}.track .walker{position:static;vertical-align:-4px;margin-right:8px}.steps{border-left:3px solid var(--acc);padding-left:14px;position:relative}}
-.step h3+p{min-height:3.2em}.step .wu{margin-top:4px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;color:var(--ink)}.step .wu span{font-weight:700;font-size:15px;letter-spacing:-.03em;color:#fff;margin-right:6px}.step .wu span sup{color:var(--acc);font-size:.6em}
-.step p b{color:var(--ink);font-weight:500}
-@media(max-width:600px){.step{padding:20px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;row-gap:4px;align-items:baseline}.step .wu{grid-column:2}.step h3+p{min-height:0}.step .num{font-size:36px;grid-row:span 2}.step h3{font-size:19px}
-.backed a.shk{margin-left:0}.steps{margin-top:24px}}
-</style>
-<main class="wrap">
-<style>
-.backed{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px;padding:28px 0;border-bottom:1px solid var(--line)}
-.backed .nm{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;font-size:clamp(20px,2vw,24px);font-weight:500;letter-spacing:-.02em;color:#C8C8C8}
-.backed .shk{margin-left:0;white-space:normal;max-width:100%;font-size:13px;color:#C9C9C9;display:inline-flex;align-items:center;min-height:44px;border-bottom:1px solid #444}.backed .shk:hover{color:#fff;border-color:var(--acc)}
-.backed .bk{display:flex;align-items:baseline;gap:10px;margin:0}.backed .bk b{font-size:24px;font-weight:700;letter-spacing:-.04em;color:#E6E6E6;line-height:1}.backed .bk b sup{font-size:.5em;color:#E6E6E6}
-.backed .more{font-size:15px;color:var(--mute);font-weight:400;letter-spacing:0}
-</style>
-<style>
-.why{display:flex;flex-direction:column;align-items:center;gap:40px;text-align:center}
-section#why{position:relative;isolation:isolate;padding:120px 0 128px;margin-top:0}section#why::before{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;background:radial-gradient(50% 70% at 50% 62%,#0B1224 0%,#05070D 60%,#030407 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}@media(max-width:600px){section#why{padding:64px 0 72px;margin-top:0}}
-.why .l{display:flex;flex-direction:column;align-items:center;gap:20px;max-width:900px}
-.why h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em}
-.why .l>p{font-size:20px;max-width:600px}
-.why .l p b{color:var(--ink);font-weight:500}
-.why ul{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line);max-width:560px}
-.why li{padding:18px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
-.why li strong{color:var(--ink);font-weight:500;font-size:19px}
-.why li strong span{color:var(--acc);font-family:'Geist Mono',monospace;font-size:14px;margin-right:10px}
-.why .l p.areas2 a{color:var(--acc);border-bottom:1px solid rgba(91,130,245,.4);padding-bottom:2px}.why .l p.areas2 a:hover{color:#fff;border-color:#fff}
-.why .l p.areas2{font-family:'Geist Mono',monospace;font-size:13px;color:var(--acc);letter-spacing:.01em;margin-top:4px}
-.shack-cta{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #333;border-radius:8px;font-family:'Geist Mono',monospace;font-size:14px;color:var(--ink)}.shack-cta:hover{border-color:var(--acc);color:#fff}
-.prox2.after{margin-top:40px;max-width:720px}
-.prox2{border-left:2px solid var(--acc);padding:2px 0 2px 18px;display:flex;flex-direction:column;gap:4px;max-width:560px;margin-top:6px}.prox2 .pt{color:var(--ink);font-size:19px;font-weight:500}.prox2 p{font-size:17px}
-.flow{width:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
-.flow canvas{width:100%;aspect-ratio:4/3;max-height:420px;display:block;border:0;background:transparent}
-.flow figcaption{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:8px}
-.flow .k{width:8px;height:8px;border-radius:50%;background:var(--acc)}
-</style>
-<section class="why" id="why">
-<div class="l">
-<p class="eye">// why −1</p>
-<h2>Nobody knows where AI is going.</h2>
-<p>So build on the fundamentals: <b>a problem worth a decade, and the right people on your journey.</b></p>
-</div>
-</section>
-<section id="method">
-<div class="method">
-<p class="eye">// how</p>
-<h2 class="mh">Get the foundation right.</h2>
-</div>
-<div class="steps">
-<article class="step"><span class="num">−1</span><h3>Direction</h3><p>Pick a problem worth a decade.</p><p class="wu"><span>V<sup>x</sup> →</span> introduces you to the researchers who see it first.</p></article>
-<article class="step"><span class="num">0</span><h3>Conviction</h3><p>Turn a hunch into a thesis.</p><p class="wu"><span>V<sup>x</sup> →</span> puts it in front of the people who would buy it.</p></article>
-<article class="step"><span class="num">1</span><h3>Velocity</h3><p>Raise from the right people, before it’s obvious to everyone else.</p><p class="wu"><span>V<sup>x</sup> →</span> architects the round, brings in top-tier investors and frontier AI leaders, and invests <b>$250K–$2M</b> before or alongside.</p></article>
-</div>
-</section>
+<p id="how"><b>From −1 to 1.</b> I start before there’s a company, or even a name.</p>
+<ul>
+<li><span class="n">−1</span> <b>Direction.</b> You pick a problem worth a decade. I open doors to people who know the domain from the inside.</li>
+<li><span class="n">0</span> <b>Conviction.</b> You turn an insight into a thesis. I connect you with operators and early customers who can pressure-test it.</li>
+<li><span class="n">1</span> <b>Velocity.</b> You raise your first round. I help you shape it with top-tier funds, angels and advisors, then join the round with a $250K–$2M check.</li>
+</ul>
 
+<p id="who"><b>Who I look for.</b> Proof, not pedigree.</p>
+<ul>
+<li>Knowledge. Earned, not taught.</li>
+<li>Integrity. Trust is the long game.</li>
+<li>Obsession. You’d work on it even if no one funded it.</li>
+</ul>
 
+<hr>
 
+<p id="portfolio"><b>V<sup>x</sup> Fund I portfolio.</b></p>
+<ul>
+<li><b>Plurai</b>: AI evals <span class="x">· <a href="https://www.linkedin.com/in/ilan-kadar/">Dr. Ilan Kadar</a></span></li>
+<li><b>Fabric</b>: Red team AI <span class="x">· <a href="https://www.linkedin.com/in/lucas-fischer-540406106/">Lucas Fischer</a></span></li>
+<li><b>Spring</b>: Product AI <span class="x">· <a href="https://www.linkedin.com/in/omri-herman-ab0329ab/">Omri Herman</a></span></li>
+<li><b>Stealth</b> <span class="x">· <a href="https://www.linkedin.com/in/gilad-katz-84540213a/">Gilad Katz</a></span></li>
+<li><b>Stealth</b>: World models <span class="x">· <a href="https://www.linkedin.com/in/ariel-shaulov-5989942a6/">Ariel Shaulov</a></span></li>
+<li><b>Stealth</b>: AI chip <span class="x">· Rose</span></li>
+</ul>
 
-<style>
-.head{display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
-.head h2.big{font-size:clamp(32px,4vw,52px);line-height:1;letter-spacing:-.045em}
-.pf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.co{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;color:var(--ink);transition:background .2s}
-a.co:hover{background:#0B1020}
-.co b{font-size:20px;font-weight:500;letter-spacing:-.01em}
-.co small{font-family:'Geist Mono',monospace;font-size:13px;color:var(--mute)}
-.co small.ex{color:var(--acc)}
-.pf.sm .co{min-height:84px;padding:18px}
-@media(max-width:600px){.co{padding:16px;min-height:96px}.co b{font-size:17px}}.pf.sm .co b{font-size:17px}
-.faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}
-@media(max-width:700px){.faces{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
-.face{display:flex;flex-direction:column;gap:12px;color:inherit}
-.face .img{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#0c0c0c;border:1px solid #1a1a1a}
-.face img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s ease}
-a.face:hover img{transform:scale(1.04)}
-.face .ph{width:100%;height:100%;display:flex;align-items:flex-end;padding:18px;box-sizing:border-box;font-size:28px;font-weight:500;letter-spacing:-.03em;color:#3a3a3a}
-.face .ph{position:relative}.face .phm{position:absolute;top:16px;left:18px;font-size:20px;font-weight:700;letter-spacing:-.04em;color:#4a4a4a}.face .phm sup{font-size:.55em;color:var(--acc)}
-.face .nm{color:var(--ink);font-size:16px;font-weight:500}
-.face .nm i{font-style:normal;color:var(--dim);font-size:13px;margin-left:4px}
-a.face:hover .nm{color:#fff}a.face:hover .nm i{color:var(--acc)}
-.face .co2{font-family:'Geist Mono',monospace;font-size:13px;color:var(--mute);margin-top:-6px}
-.face .note{font-size:13px;color:var(--dim);margin-top:-6px}
-.intro{margin-top:24px;font-size:15px;color:var(--mute)}
-.refs{font-size:16px;color:var(--mute)}.refs b{color:var(--ink);font-weight:500}
-.co .fd{font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px}a.fd:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}a.fd{min-height:32px}
-.co .fd .av{width:36px;height:36px;border-radius:50%;object-fit:cover;filter:grayscale(1);transition:filter .5s;border:1px solid var(--line)}.co:hover .fd .av{filter:grayscale(0)}.co .fd.ph::before{display:none}
-.co .fd::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
-.gpl{font-size:clamp(18px,1.8vw,22px);line-height:1.7;color:var(--ink);letter-spacing:-.01em;max-width:1000px}.gpl a{color:var(--ink)}.gpl a:hover{color:#fff}.gpl .st{font-family:'Geist Mono',monospace;font-size:12px;color:var(--acc);margin-left:6px;vertical-align:2px}.gpl .sep{color:#3a3a3a;margin:0 6px}.gpl>span{white-space:nowrap}
-.sub2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:56px 0 16px}
-</style>
-<style>
-.who .l{display:flex;flex-direction:column;gap:14px;max-width:900px}
-.who h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em}
-.traits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:32px;border-top:1px solid var(--line)}
-.trait{padding:28px 28px 8px 0;display:flex;flex-direction:column;gap:12px}
-.trait+.trait{padding-left:28px;border-left:1px solid var(--line)}
-.trait b{font-size:clamp(30px,3.4vw,44px);font-weight:500;letter-spacing:-.035em;color:var(--ink);line-height:1}
-.trait b i{font-style:normal;color:var(--acc)}
-.trait p{font-size:17px;max-width:300px}
-@media(max-width:700px){.traits{grid-template-columns:1fr}.trait,.trait+.trait{padding:22px 0 18px;border-left:0;border-bottom:1px solid var(--line)}}
-</style>
-<section id="who" class="who">
-<div class="l"><p class="eye">// who we look for</p><h2>Proof, not pedigree.</h2></div>
-<div class="traits">
-<div class="trait"><b>Knowledge<i>.</i></b><p>Earned, not taught. If it can be taught, it can be copied.</p></div>
-<div class="trait"><b>Integrity<i>.</i></b><p>Long games, with people you’d play them with again.</p></div>
-<div class="trait"><b>Obsession<i>.</i></b><p>Humble enough to learn. Stubborn enough to last.</p></div>
-</div>
-</section>
+<p><b>Earlier first checks.</b></p>
+<ul>
+<li><a href="https://www.deci.ai/">Deci</a> <span class="x">· acquired by Nvidia</span></li>
+<li><a href="https://dreamgroup.com/">Dream</a> <span class="x">· unicorn</span></li>
+<li><a href="https://www.antidotehealth.com/">Antidote Health</a> <span class="x">· unicorn</span></li>
+<li><a href="https://www.xtend.me/">Xtend</a> <span class="x">· public, NYSE: XTND</span></li>
+<li><a href="https://www.forsightrobotics.com/">Forsight Robotics</a> <span class="x">· robotic surgery</span></li>
+<li><a href="https://www.lagunahealth.com/">Laguna Health</a> <span class="x">· acquired by Elligint Health</span></li>
+<li><a href="https://rightbound.io/">Rightbound</a> <span class="x">· acquired by Gong</span></li>
+<li><a href="https://www.simplex.com/">Simplex</a> <span class="x">· acquired by Nuvei</span></li>
+<li><a href="https://www.holisto.com/">Holisto</a> <span class="x">· acquired by Trivago</span></li>
+<li><a href="https://www.movexii.com/en">Moovex</a> <span class="x">· acquired by iCabbi</span></li>
+<li><a href="https://www.matia.io/">Matia</a> <span class="x">· AI data infrastructure, Series A</span></li>
+<li><a href="https://yukidata.com/">Yuki</a> <span class="x">· AI data cost control, seed</span></li>
+<li><a href="https://www.agavehealth.com/">Agave</a> <span class="x">· mental health</span></li>
+<li>Oz <span class="x">· physical AI</span></li>
+<li>Intent</li>
+<li><a href="https://arattaminerals.com/">Aratta</a> <span class="x">· minerals from industrial waste, formerly CarbonBlue</span></li>
+</ul>
 
+<hr>
 
+<p id="about"><b>About.</b> I’m <a href="https://www.linkedin.com/in/avishagbohbot/">Avishag Bohbot</a>. I founded V<sup>x</sup> to work with founders from −1, and often write their first check. You won’t find me in the press release. You’ll find me in your call log.</p>
+<p style="margin-top:-10px">V<sup>x</sup> LPs include Bessemer, Lightspeed and researchers from frontier AI labs.</p>
+<p style="margin-top:-10px"><b>Focus.</b> AI infrastructure, defense, hardtech and frontier systems.</p>
+<p><b>APEX.</b> I built <a href="https://www.apex.org.il">APEX</a> to bring together Israel’s top 0.1% of AI talent, so Israel leads this wave. I also built <a href="https://www.apex.org.il/the-shack">The Shack</a>, a residency by the sea and a safe space to build.</p>
+<p><b>Working on something hard?</b> <a href="https://www.linkedin.com/in/avishagbohbot/">Message me</a>. I read everything.</p>
 
-<section id="portfolio">
-<div class="head"><p class="eye">// V<sup style="color:var(--acc)">x</sup> portfolio</p><h2 class="big">In good company.</h2></div>
-<div class="faces" id="pf"></div>
+<hr>
+<footer>© 2026 Velocity<sup style="color:var(--acc)">x</sup> · Tel Aviv</footer>
 
-<div class="sub2"><p class="eye">// avishag’s portfolio · first check · inception</p></div>
-<p class="gpl" id="gp"></p>
-</section>
-
-
-<style>
-.me{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
-.me img{flex:0 1 340px;width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
-.me .txt{flex:1 1 420px;display:flex;flex-direction:column;gap:18px}
-.me h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em}
-.me .role{font-size:16px;color:var(--mute);margin-top:10px}.me .meta{display:flex;flex-direction:column;gap:4px;max-width:600px}.me .meta p{font-size:15px;color:var(--dim)}
-.me p.b{font-size:19px;line-height:1.6;max-width:600px;color:var(--ink)}
-.me .prox{border-left:2px solid var(--acc);padding:4px 0 4px 20px;display:flex;flex-direction:column;gap:8px;max-width:600px}
-.me .prox .pt{color:var(--ink);font-size:20px;font-weight:500;letter-spacing:-.01em}
-.me .prox p{font-size:17px}
-.me .prox .pt2{color:var(--ink);font-weight:500}
-.me .sm2{font-size:15px;color:var(--dim)}
-.me a.inl{color:var(--ink);border-bottom:1px solid #444;padding-bottom:1px}.me a.inl:hover{color:#fff}
-.me .lp{font-size:13px;color:var(--mute);margin-top:-10px}
-.me .focus{display:flex;flex-direction:column;gap:6px;max-width:600px}.me .focus p{font-size:17px;color:var(--ink)}.me .focus .fa{font-size:13px;color:var(--acc)}
-.me .lk{display:flex;flex-wrap:wrap;gap:20px;font-size:15px}
-.me .lk a{color:var(--ink);border-bottom:1px solid #444;padding-bottom:2px}.me .lk a:hover{border-color:var(--acc)}
-</style>
-<section id="avishag" class="me">
-<img src="/avishag.jpg" alt="Avishag Bohbot">
-<div class="txt">
-<div><h2>Avishag Bohbot</h2>
-<p class="role">Founder, Velocity<sup>x</sup> &amp; APEX</p></div>
-<p class="b">Velocity<sup>x</sup> backs founders before there’s a company, in the chaos, where help matters most. <a class="inl" href="https://www.apex.org.il">APEX ↗</a> gives Israel’s best talent a home to learn, build and scale at the frontier of AI. Both meet at <a class="inl" href="https://www.apex.org.il/the-shack">The Shack ↗</a>, a residency by the sea.</p>
-<div class="meta"><p>Velocity<sup>x</sup> is backed by Bessemer, Lightspeed and researchers from leading AI labs.</p>
-<p>Focus: AI infrastructure, defense, hardtech, frontier systems.</p></div>
-<div class="lk"><a href="https://www.linkedin.com/in/avishagbohbot/">LinkedIn ↗</a></div>
-</div>
-</section>
-
-<style>
-.end{margin-top:96px;border:1px solid var(--line);border-radius:8px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end;background:radial-gradient(120% 140% at 100% 100%,#0E1A36 0%,#000 60%)}
-.end h2{max-width:620px}
-a.end{color:inherit;transition:border-color .3s}a.end:hover{border-color:#34477A}.endh{font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:-.04em}.endh span{color:var(--acc)}
-.close{margin-top:96px;padding:56px 0 8px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}.close h2{font-size:clamp(40px,5.5vw,72px);line-height:1;letter-spacing:-.045em}.close h2 span{color:var(--acc)}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:40px 0 48px;margin-top:64px;border-top:1px solid var(--line);font-size:13px}
-footer .links a{color:var(--mute)}
-footer{align-items:center}.fmark{display:flex;align-items:center;gap:16px}.fmark b{font-size:44px;font-weight:700;letter-spacing:-.04em;color:var(--ink);line-height:1}.fmark b sup{font-size:.5em;color:var(--acc)}.fmark .mono{font-size:13px}
-</style>
-<footer>
-<span class="fmark"><b>V<sup>x</sup></b><span class="mono">Velocity<sup>x</sup> · inception capital</span></span>
-<span class="mono">© 2026 · Tel Aviv</span>
-</footer>
 </main>
-
-<script>
-{
-
-const co=(arr,id)=>{document.getElementById(id).innerHTML=arr.map(([n,t,u,ex])=>{const inner=`<b>${n}</b><small class="${ex?'ex':''}">${[t,ex].filter(Boolean).join(' · ')}</small>`;return u?`<a class="co" href="${u}">${inner}</a>`:`<div class="co">${inner}</div>`}).join('')};
-const vx=[['Plurai','AI evals','Dr. Ilan Kadar','https://www.linkedin.com/in/ilan-kadar/','/f/ilan.jpg'],['Fabric','Red team AI','Lucas Fischer','https://www.linkedin.com/in/lucas-fischer-540406106/','/f/lucas.jpg'],['Stealth','','Gilad Katz','https://www.linkedin.com/in/gilad-katz-84540213a/','/f/gilad.jpg'],['Spring','Product AI','Omri Herman','https://www.linkedin.com/in/omri-herman-ab0329ab/','/f/omri.jpg'],['Stealth','World models','Ariel Shaulov','https://www.linkedin.com/in/ariel-shaulov-5989942a6/','/f/ariel.jpg'],['Stealth','AI chip','Rose','https://www.google.com/maps/place/Kfar+Vradim,+Israel','/f/rose.jpg']];
-document.getElementById('pf').innerHTML=vx.map(([c,t,n,li,ph,note])=>{const img=ph?`<div class="img"><img src="${ph}" alt="${n}" loading="lazy"></div>`:`<div class="img"><div class="ph"><span class="phm">V<sup>x</sup></span>${c}</div></div>`;const inner=`${img}${n?`<span class="nm">${n}${li?'<i>↗</i>':''}</span>`:''}<span class="co2">${[c,t].filter(Boolean).join(' · ')}</span>${note?`<span class="note">${note}</span>`:''}`;return li?`<a class="face" href="${li}">${inner}</a>`:`<div class="face">${inner}</div>`}).join('');
-document.getElementById('gp').innerHTML=[['Dream','Security','https://dreamgroup.com/'],['Deci','AI','https://www.deci.ai/','Acquired'],['Forsight Robotics','Robotics','https://www.forsightrobotics.com/'],['Antidote','Health','https://www.antidotehealth.com/'],['Xtend','Defense','https://www.xtend.me/','IPO'],['Oz','Physical AI',''],['Intent','',''],['Yuki','','https://yukidata.com/'],['Matia','AI','https://www.matia.io/'],['Holisto','Travel','https://www.holisto.com/','Acquired'],['Rightbound','Sales','https://rightbound.io/','Acquired'],['Moovex','Logistics','https://www.movexii.com/en','Acquired'],['Simplex','Fintech','https://www.simplex.com/','Acquired'],['Laguna Health','Health','https://www.lagunahealth.com/','Acquired'],['Aratta','',''],['Agave','Mental health','https://www.agavehealth.com/']].map(([n,t,u,ex])=>{const nm=u?`<a href="${u}">${n}</a>`:n;return `<span>${nm}${ex?`<span class="st">${ex}</span>`:''}</span>`}).join(' <span class="sep">/</span> ');
-
-const hero=document.getElementById('top');
-if(!matchMedia('(hover:hover)').matches){hero.addEventListener('click',e=>{if(!e.target.closest('a'))hero.classList.toggle('color')})}
-}
-{const cv=document.getElementById('flow');if(cv){const x=cv.getContext('2d');let W,H,P=[],cx,cy,t=0;const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const words=['new model','new lab','benchmark','hype','new API','pivot','trend','agent','funding','new model'];
-function size(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);cx=W*.5;cy=H*.5;
-P=Array.from({length:Math.round(W*H/1500)},(_,i)=>({x:Math.random()*W,y:Math.random()*H,v:.35+Math.random()*.9,s:Math.random()*1.4+.4,w:i<words.length?words[i]:null}))}
-function step(){t+=.006;x.clearRect(0,0,W,H);
-const R=Math.min(W,H)*.13;
-for(const p of P){const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy)||1;
-let ang=Math.sin(p.y*.012+t)*.6+Math.cos(p.x*.008-t*.7)*.4;let vx=Math.cos(ang)*p.v,vy=Math.sin(ang)*p.v*.6;
-if(d<R*2.4){const f=(R*2.4-d)/(R*2.4);vx+=dx/d*f*1.6;vy+=dy/d*f*1.6;vx+=-dy/d*f*.8;vy+=dx/d*f*.8}
-if(!red){p.x+=vx;p.y+=vy}
-if(p.x>W+40)p.x=-40;if(p.x<-40)p.x=W+40;if(p.y>H+20)p.y=-20;if(p.y<-20)p.y=H+20;
-if(p.w){x.fillStyle='rgba(160,160,160,.38)';x.font='11px Geist Mono, monospace';x.fillText(p.w,p.x,p.y)}
-else{x.strokeStyle='rgba(200,200,200,'+(.14+p.s*.2)+')';x.lineWidth=p.s*.9;x.lineCap='round';x.beginPath();x.moveTo(p.x-vx*7,p.y-vy*7);x.lineTo(p.x,p.y);x.stroke()}}
-const pulse=(t*0.45)%1;for(let k=0;k<3;k++){const q=(pulse+k/3)%1;x.strokeStyle='rgba(91,130,245,'+(.5*(1-q))+')';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R*.35+q*R*1.4,0,7);x.stroke()}
-x.fillStyle='#5B82F5';x.beginPath();x.arc(cx,cy,R*.28,0,7);x.fill();
-x.fillStyle='#EDEDED';x.font='500 13px Geist, sans-serif';x.textAlign='center';x.fillText('the problem',cx,cy+R*.28+20);x.textAlign='start';
-if(!red)requestAnimationFrame(step)}
-const ro=new ResizeObserver(()=>{size();if(red)step()});ro.observe(cv);size();step()}}
-
-</script>
 </body>
 </html>
